@@ -22,7 +22,7 @@ npm start
 
 That is the recommended GitHub-friendly flow.
 
-- `cd .\pakiship_mobile_frontend-main` moves into the actual project root
+- `cd .\pakiship_mobile_fe-main` moves into the actual project root
 - `npm run setup` installs dependencies for the default app
 - `npm start` starts the default app, which is `pakiShip_Signup-main`
 
