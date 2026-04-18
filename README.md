@@ -15,7 +15,7 @@ This repository contains multiple Expo/React Native frontend apps for PakiShip.
 From the outer downloaded folder, run:
 
 ```powershell
-cd .\pakiship_mobile_frontend-main
+cd .\pakiship_mobile_fe-main
 npm run setup
 npm start
 ```
